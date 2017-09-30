@@ -1,2 +1,2 @@
 There are 12 pentomino pieces, 18 shapes (counting reflections):
-![Pentominoes](puzzlepoesis/images/pentominoes.jpg)
+![Pentominoes](/puzzlepoesis/images/pentominoes.jpg)
